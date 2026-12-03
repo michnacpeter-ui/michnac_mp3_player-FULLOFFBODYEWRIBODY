@@ -1,0 +1,6 @@
+PySide6
+numpy
+scipy
+miniaudio
+sounddevice
+mutagen
